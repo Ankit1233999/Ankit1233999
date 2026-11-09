@@ -3,13 +3,11 @@
 <h3 align="center">B.Tech Computer Science Student | Aspiring Software Engineer | Full-Stack Developer</h3>
 
 <p align="center">
-  Passionate about building real-world applications, developing scalable web solutions, and solving problems through Data Structures & Algorithms.
+  Building real-world applications, developing scalable web solutions, and solving problems through Data Structures & Algorithms.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ankit1233999">
-    <img src="https://komarev.com/ghpvc/?username=Ankit1233999&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ankit1233999&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
@@ -17,13 +15,13 @@
 ## 👨‍💻 About Me
 
 - 🎓 Pursuing B.Tech in Computer Science Engineering at JECRC University, Rajasthan (2023–2027).
-- 💻 Aspiring Software Engineer with an interest in Full-Stack Development.
+- 💻 Aspiring Software Engineer interested in Full-Stack Development.
 - 🚀 Currently working as a Web Development Intern at Zaalima Development.
-- 👥 Working as a Team Leader, assigning tasks and coordinating team activities.
-- 🌱 Continuously improving my Data Structures & Algorithms and problem-solving skills.
-- 🛠️ Experienced in building web applications using React.js, Next.js, Node.js, Django, and MySQL.
-- 🔍 Interested in software engineering, backend development, and modern web technologies.
-- 🎯 Goal: To become a skilled Software Engineer and contribute to impactful technology solutions.
+- 👥 Taking Team Leader responsibilities, including task allocation and team coordination.
+- 🌱 Practicing Data Structures & Algorithms and solving LeetCode problems.
+- 🛠️ Building applications using React.js, Next.js, Node.js, Django, and MySQL.
+- 🔍 Interested in Backend Development, Software Engineering, and modern technologies.
+- 🎯 Goal: To build impactful software solutions and grow as a Software Engineer.
 
 ---
 
@@ -55,38 +53,38 @@
 </p>
 
 ### Core Computer Science
-- Data Structures & Algorithms (DSA)
-- Object-Oriented Programming (OOPs)
-- Database Management Systems (DBMS)
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
 - Operating Systems
 - Computer Networks
 - Problem Solving
 
 ---
 
-## 🚀 My Projects
+## 🚀 Featured Projects
 
 ### 1. AgileFlow – Agile Management Tool
 🔗 [GitHub Repository](https://github.com/Ankit1233999/Agile-management-tool)
 
-- Developed a project management application for organizing and tracking team tasks.
+- Developed a project management platform to organize and track team tasks.
 - Implemented workspace management and Kanban board functionality.
-- Built an interactive frontend using React.js and Material UI.
-- Worked on frontend and backend integration.
+- Built interactive interfaces using React.js and Material UI.
+- Integrated frontend components with backend APIs.
 
 **Technologies:** React.js, JavaScript, Material UI, Node.js, Express.js, MySQL.
 
 ### 2. Amazon Clone
 - Developed an Amazon-inspired e-commerce website.
-- Practiced responsive web design and frontend development.
-- Implemented product-focused UI components.
+- Created responsive product-focused UI components.
+- Practiced frontend development and responsive web design.
 
 **Technologies:** HTML, CSS, JavaScript.
 
 ### 3. College Platform
 🔗 [GitHub Repository](https://github.com/Ankit1233999/collage-platform)
 
-- Developed a web application for college-related information management.
+- Developed a platform for managing college-related information.
 - Implemented student authentication and notice board functionality.
 - Created a notes-sharing module for students.
 
@@ -97,14 +95,14 @@
 
 - Developed a responsive e-commerce website.
 - Implemented product browsing and shopping cart functionality.
-- Focused on user-friendly design and responsive layouts.
+- Focused on user-friendly interfaces and responsive layouts.
 
 **Technologies:** React.js, JavaScript, HTML, CSS.
 
-### 5. LeetCode – Problem Solving
-- Regularly practicing Data Structures and Algorithms.
-- Solving coding challenges using Python and C++.
-- Improving logical thinking, coding efficiency, and problem-solving skills.
+### 5. LeetCode – DSA Practice
+- Regularly solving Data Structures and Algorithms problems.
+- Practicing coding challenges using Python and C++.
+- Improving problem-solving skills and algorithmic thinking.
 
 🔗 [Visit My LeetCode Profile](https://leetcode.com/)
 
@@ -116,24 +114,22 @@
 
 **August 2026 – Present**
 
-- Contributing to the development of responsive and user-friendly web applications.
-- Developing, implementing, and improving application features using modern web technologies.
+- Developing responsive and user-friendly web applications.
+- Implementing and improving application features.
 - Performing application testing, debugging, and troubleshooting.
-- Collaborating with team members to complete development tasks.
-- Leading the development team by assigning tasks and distributing responsibilities.
-- Monitoring team progress and coordinating activities to ensure timely task completion.
-- Participating in problem-solving and improving application functionality.
+- Collaborating with team members on development tasks.
+- Assigning tasks and distributing responsibilities among team members.
+- Monitoring progress and coordinating team activities.
+- Contributing to problem-solving and application improvements.
 
-**Skills Gained:**
-
-React.js • JavaScript • HTML5 • CSS3 • Node.js • Express.js • Git • GitHub • Debugging • Team Leadership • Task Management • Agile Development.
+**Skills:** React.js, JavaScript, HTML5, CSS3, Node.js, Express.js, Git, GitHub, Debugging, Team Leadership, Task Management, Agile Development.
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ankit1233999&show_icons=true&theme=tokyonight&hide_border=true" alt="Ankit's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ankit1233999&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
@@ -168,15 +164,5 @@ React.js • JavaScript • HTML5 • CSS3 • Node.js • Express.js • Git �
 </p>
 
 <p align="center">
-  Thanks for visiting my GitHub profile!
+  Thanks for visiting my GitHub profile! 
 </p>
-
----
-
-### 🤝 Connect With Me
-
-- 💼 LinkedIn: [Ankit Saini](https://www.linkedin.com/in/ankit-saini-a063a529b/)
-- 💻 GitHub: [Ankit1233999](https://github.com/Ankit1233999)
-- 📧 Email: Available on my LinkedIn profile
-
-Feel free to connect with me for collaboration, projects, and learning opportunities!
