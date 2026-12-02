@@ -2,13 +2,9 @@
 
 \<h3 align="center">B.Tech Computer Science Student | Aspiring Software Engineer | Full-Stack Developer\</h3>
 
-\<p align="center">
-&#x20; Building real-world applications, developing web solutions, and solving problems through Data Structures & Algorithms.
-\</p>
+\<p align="center">   Building real-world applications, developing web solutions, and solving problems through Data Structures & Algorithms. \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ankit1233999&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Ankit1233999\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Ankit1233999&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Ankit1233999\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
 
 ---
 
@@ -16,7 +12,7 @@
 
 - 🎓 Pursuing B.Tech in Computer Science Engineering at JECRC University, Rajasthan (2023–2027).
 - 💻 Aspiring Software Engineer interested in Full-Stack Development.
-- 🚀 Completed a Web Development Internship at Zaalima Development.
+- 🚀 Successfully completed a Web Development Internship at Zaalima Development.
 - 👥 Worked as a Team Leader, managing task allocation and team coordination.
 - 🌱 Practicing Data Structures & Algorithms and solving LeetCode problems.
 - 🛠️ Building applications using React.js, Next.js, Node.js, Django, and MySQL.
@@ -35,27 +31,19 @@
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" /> \</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,django](https://skillicons.dev/icons?i=nodejs,express,django)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,django](https://skillicons.dev/icons?i=nodejs,express,django)" /> \</p>
 
 ### Database & ORM
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,prisma](https://skillicons.dev/icons?i=mysql,mongodb,prisma)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,prisma](https://skillicons.dev/icons?i=mysql,mongodb,prisma)" /> \</p>
 
 ### Developer Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel](https://skillicons.dev/icons?i=git,github,vscode,vercel)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel](https://skillicons.dev/icons?i=git,github,vscode,vercel)" /> \</p>
 
 ### Core Computer Science
 
@@ -72,16 +60,17 @@
 
 ### 1. Personal Portfolio Website
 
-🔗 **Live Demo:** [View Portfolio](YOUR_PORTFOLIO_WEBSITE_URL)
+🔗 **Live Demo:** [View My Portfolio](https://portfolio-website-dun-one-17.vercel.app/)
 
-🔗 **GitHub Repository:** [Portfolio Source Code](YOUR_PORTFOLIO_GITHUB_REPOSITORY_URL)
+🔗 **GitHub Repository:** Add your portfolio GitHub repository link here.
 
 - Developed a personal portfolio website to showcase my skills, projects, and professional experience.
 - Created a modern and responsive user interface.
 - Added dedicated sections for About Me, Technical Skills, Projects, and Contact Information.
 - Focused on clean design, smooth navigation, and user experience.
+- Deployed the website using Vercel.
 
-**Technologies:** HTML, CSS, JavaScript.
+**Technologies:** HTML, CSS, JavaScript, Vercel.
 
 ### 2. AgileFlow – Agile Management Tool
 
@@ -116,7 +105,10 @@
 
 **August 2026 – November 2026**
 
-\<p>   \<img src="[https://img.shields.io/badge/Internship-Completed-success?style=flat-square](https://img.shields.io/badge/Internship-Completed-success?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Mode-Remote-blue?style=flat-square](https://img.shields.io/badge/Mode-Remote-blue?style=flat-square)" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Internship-Completed-success?style=flat-square](https://img.shields.io/badge/Internship-Completed-success?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Mode-Remote-blue?style=flat-square](https://img.shields.io/badge/Mode-Remote-blue?style=flat-square)" />
+\</p>
 
 - Successfully completed a three-month Web Development Internship.
 - Developed responsive and user-friendly web application features.
@@ -153,9 +145,13 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ankit1233999&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ankit1233999\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Ankit1233999&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ankit1233999\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
+\</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit1233999&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit1233999\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit1233999&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit1233999\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
 
 \<p align="center">
 &#x20; \<img src="[https://streak-stats.demolab.com?user=Ankit1233999&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ankit1233999\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
@@ -165,11 +161,18 @@
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/ankit-saini-a063a529b/](https://www.linkedin.com/in/ankit-saini-a063a529b/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" height="40" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/Ankit1233999](https://github.com/Ankit1233999)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" height="40" alt="GitHub"/>   \</a> \</p>
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/ankit-saini-a063a529b/](https://www.linkedin.com/in/ankit-saini-a063a529b/)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" height="40" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Ankit1233999](https://github.com/Ankit1233999)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" height="40" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
 - 💼 LinkedIn: [Ankit Saini](https://www.linkedin.com/in/ankit-saini-a063a529b/)
 - 💻 GitHub: [Ankit1233999](https://github.com/Ankit1233999)
-- 🌐 Portfolio: [Visit My Portfolio](YOUR_PORTFOLIO_WEBSITE_URL)
+- 🌐 Portfolio: [Visit My Portfolio](https://portfolio-website-dun-one-17.vercel.app/)
 - 📧 Email: Available on my LinkedIn profile.
 
 ---
